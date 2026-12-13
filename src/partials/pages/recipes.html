@@ -1,0 +1,102 @@
+<!-- Recipes page-->
+<div id="view-recipes" class="view">
+  <!-- Hero section -->
+  <section id="hero" class="hero-section">
+    <div class="container hero-container">
+      <p class="badge badge-orange">Weekly menu, no chaos</p>
+      <h1 class="hero-title">What are we cooking this week?</h1>
+      <p class="hero-subtitle">
+        Find a recipe, drop it into your weekly plan, and we will build the
+        shopping list for you.
+      </p>
+      <form role="search" class="hero-search-form">
+        <div class="search-input-wrapper">
+          <svg width="20" height="20" aria-hidden="true" class="search-icon">
+            <use href="./icons.svg#icon-search"></use>
+          </svg>
+          <input
+            type="search"
+            class="hero-search-input"
+            placeholder="Try: pasta, salad"
+            aria-label="Search recipes"
+          />
+        </div>
+        <button type="submit" class="btn btn-primary btn-search">Search</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Filter section -->
+
+  <section id="filter" class="filter-section">
+    <div class="container filter-container">
+      <div class="filter-categories-wrapper">
+        <ul class="filter-categories-list">
+          <li>
+            <button type="button" class="filter-category-btn active">
+              All
+            </button>
+          </li>
+          <li>
+            <button type="button" class="filter-category-btn">Breakfast</button>
+          </li>
+          <li>
+            <button type="button" class="filter-category-btn">Lunch</button>
+          </li>
+          <li>
+            <button type="button" class="filter-category-btn">Dinner</button>
+          </li>
+          <li>
+            <button type="button" class="filter-category-btn">Snack</button>
+          </li>
+          <li>
+            <button type="button" class="filter-category-btn">Dessert</button>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Sorted by -->
+
+      <div class="filter-actions">
+        <div class="filter-sort-wrapper">
+          <select class="filter-sort-select" aria-label="Sort recipes by">
+            <option value="rating">Sort by: Rating</option>
+            <option value="popular">Sort by: Popular</option>
+            <option value="newest">Sort by: Newest</option>
+          </select>
+        </div>
+
+        <button
+          type="button"
+          class="more-filters-btn"
+          aria-label="Open more filters"
+        >
+          <svg
+            width="24"
+            height="24"
+            aria-hidden="true"
+            class="filter-btn-icon"
+          >
+            <use href="./icons.svg#icon-sliders"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recipes section -->
+  <section id="recipes" class="recipes-section">
+    <div class="container recipes-container">
+      <h2>Dinner</h2>
+      <span>24 recipes</span>
+      <ul class="recipes-list">
+        <li class="recipe-card">
+          <img src="" alt="" />
+          <h3>Classic Margherita Pizza</h3>
+        </li>
+      </ul>
+      <p>Showing 3 of 24</p>
+      <button type="button">Load more</button>
+    </div>
+  </section>
+</div>
