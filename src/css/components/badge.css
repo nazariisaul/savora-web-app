@@ -1,14 +1,15 @@
+/* Base badge (Hero, Recipe card tag, etc.) */
 .badge {
+  display: inline-flex;
+  align-items: center;
   align-self: flex-start;
-  background: var(--color-accent-soft);
-  color: #9a3412;
   font-size: 13px;
   font-weight: 600;
   padding: 6px 14px;
   border-radius: var(--radius-full);
 }
 
-/* Mobsle menu */
+/* Mobile menu counters */
 .menu-badge {
   margin-left: auto;
   display: inline-flex;
@@ -22,6 +23,7 @@
   font-weight: 600;
 }
 
+/* Color modifiers */
 .badge-green {
   background-color: var(--color-primary-soft);
   color: var(--color-primary);
